@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""A courtroom drama, but the defendants are household electronics.
+"""A custody hearing where the parents are household electronics.
 
-The alarm clock claims the GPS had morning duty. The GPS claims the
-alarm clock did. While they litigate, their human sleeps through the
-whole trial and wakes up already late for work.
+The alarm swears the GPS had morning duty. The GPS swears the alarm
+did. While the two of them argue jurisdiction, their human sleeps
+straight through the hearing and wakes up already late for work.
 """
 
 import os
 import sys
 
-# The verdict, delivered in exactly one sentence.
-VERDICT = (
+# The ruling, handed down in exactly one sentence.
+RULING = (
     "I am late because my alarm and my GPS had a custody dispute "
     "over me this morning, and each one swore the other was "
     "responsible for waking me up."
@@ -20,8 +20,8 @@ LIMIT = 280
 CLOSERS = ".!?"
 
 
-def judge(sentence):
-    """Cross-examine the sentence; return it only if it holds up."""
+def cross_examine(sentence):
+    """Question the sentence hard; return it only if it holds up."""
     if sentence.strip() != sentence:
         raise ValueError("padding around the sentence")
     if any(ch in sentence for ch in "\r\n"):
@@ -35,8 +35,8 @@ def judge(sentence):
     return sentence
 
 
-def courtroom():
-    """Where the verdict gets filed: sandbox first, local fallback."""
+def clerk_office():
+    """Where the ruling gets filed: sandbox first, local fallback."""
     for folder in ("/output", os.path.join(os.getcwd(), "output")):
         try:
             os.makedirs(folder, exist_ok=True)
@@ -51,12 +51,12 @@ def courtroom():
 
 
 def main():
-    sentence = judge(VERDICT)
-    path = courtroom()
+    sentence = cross_examine(RULING)
+    path = clerk_office()
     with open(path, "w", encoding="utf-8") as fh:
         fh.write(sentence)
-    # One line for the record: what was filed, and where.
-    print(f"verdict filed: {len(sentence)} chars -> {path}")
+    # Court adjourned: report what was filed, and where it lives.
+    print(f"ruling filed: {len(sentence)} chars -> {path}")
     return 0
 
 

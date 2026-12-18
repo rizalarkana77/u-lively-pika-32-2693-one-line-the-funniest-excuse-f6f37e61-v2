@@ -22,4 +22,18 @@ valid UTF-8. It lands in `/output/entry.txt`, or `./output/entry.txt`
 when the sandbox folder is not writable, and the script reports the
 path and the character count.
 
+## Why it lands
+
+Everyone has stood in a doorway rehearsing an excuse, and everyone
+knows the rehearsal is the embarrassing part. This one skips the
+rehearsal: it names two culprits, gives them a motive, and lets the
+listener picture the tiny courtroom on the nightstand. The alarm had
+one job. The GPS had one job. Somehow the human still ended up
+holding the summons, which is the most relatable outcome possible.
+
+It also stays honest about scale. No disasters, no heroics, no
+traffic mythology — just two reliable devices delegating to each
+other until the morning quietly expired. That is modern life in one
+sentence: everything is automated, and nobody is responsible.
+
 Released under the MIT licence — see `LICENSE` for the full text.

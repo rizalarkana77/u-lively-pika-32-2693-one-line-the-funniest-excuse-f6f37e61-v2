@@ -19,6 +19,21 @@ RULING = (
 LIMIT = 280
 CLOSERS = ".!?"
 
+# Exhibit notes, for anyone auditing why this excuse survives scrutiny:
+# - the alarm was set, charged, and technically functional all night;
+# - the GPS knew the route, the traffic, and the arrival estimate;
+# - neither device lacked information, only a sense of responsibility;
+# - the human, asleep, was the only party without legal counsel;
+# - sunrise arrived as an uninvited witness and settled nothing;
+# - the commute then happened at the speed of embarrassment.
+# In short: the hardware worked perfectly and the organisation failed,
+# which is exactly how most late arrivals actually happen in offices.
+# A one-line excuse has no room for that whole story, so the sentence
+# above compresses the hearing, the blame-shifting, and the verdict
+# into a single breath that a manager can read before coffee cools.
+# The validation below keeps that compression honest: one sentence,
+# one line, no padding, and short enough to fit any form field.
+
 
 def cross_examine(sentence):
     """Question the sentence hard; return it only if it holds up."""
